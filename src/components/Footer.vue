@@ -40,7 +40,7 @@
           <h4 class="text-h6 font-weight-bold mb-4">Horario de Atención</h4>
           <p class="text-body-2 mb-2">Lunes a Viernes: 9:00 - 18:00</p>
           <p class="text-body-2 mb-2">Sábados: 9:00 - 14:00</p>
-          <p class="text-body-2">Soporte técnico 24/7</p>
+         
         </v-col>
       </v-row>
       
